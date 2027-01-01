@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 -3 113 113">
+<defs>
+<linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#2ea5f4"/><stop offset=".9" stop-color="#63e6ff"/></linearGradient>
+<linearGradient id="yellow" x2="0" y2="1"><stop stop-color="#ffb11b"/><stop offset=".52" stop-color="#ffdf32"/><stop offset="1" stop-color="#fff578"/></linearGradient>
+<linearGradient id="white" x2="0" y2="1"><stop stop-color="#c5f5ff"/><stop offset=".55" stop-color="#fff"/></linearGradient><g id="lens" stroke="#163554" stroke-width="5.5" stroke-linejoin="round">
+<g transform="rotate(44 61 44)">
+<rect x="53" y="65" width="16" height="49" fill="#3577b1"/>
+<rect x="49" y="83" width="24" height="38" rx="9" fill="#ff8b32"/>
+<rect x="52" y="85.5" width="13" height="31.5" rx="6" fill="#ffd543" stroke="none"/>
+<path d="M55 92v13" fill="none" stroke-linecap="round" stroke="#fff6b1" stroke-width="4"/>
+<path d="M49 81q11 3 24 0" fill="none"/>
+</g>
+<circle cx="61" cy="44" r="36.5" fill="#f3ffff"/>
+<circle cx="61" cy="44" r="27.5" fill="url(#glass)" stroke-width="4"/>
+<path d="M39 51Q47 72 69 67Q80 63 84 55Q60 66 39 51" fill="#89fafe" stroke="none"/>
+<path d="M42 40Q44 29 55 25M62 24h1" stroke-linecap="round" fill="none" stroke="white" stroke-width="6"/>
+<path d="M68 33Q69 44 81 46Q69 48 68 59Q65 48 55 46Q66 44 68 33" fill="white" stroke="none"/>
+</g></defs><use xlink:href="#lens"/></svg>
